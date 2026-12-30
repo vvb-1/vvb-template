@@ -1,8 +1,8 @@
 # VVB repo template — owner rules. Last reviewer wins per path.
-/                                    @vvb-crab-bot
-/.github/                            @vvb-crab-bot
-/scripts/                            @vvb-crab-bot
-/admin-panel/                        @vvb-crab-bot
+/                                    @kristianlyckebris @vvb-1
+/.github/                            @kristianlyckebris @vvb-1
+/scripts/                            @kristianlyckebris @vvb-1
+/admin-panel/                        @kristianlyckebris @vvb-1
 # Add your domain paths below. Example:
-# /api/                              @vvb-crab-bot
-# /database/                          @vvb-crab-bot
+# /api/                              @kristianlyckebris @vvb-1
+# /database/                         @kristianlyckebris @vvb-1
